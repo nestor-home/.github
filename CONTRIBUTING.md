@@ -11,6 +11,9 @@ its checks; this page holds what all repositories share.
   `feat: add a QR pairing method`, `fix: keep refused codes`, `docs: …`, `refactor: …`, `test: …`,
   `ci: …`, `chore: …`. A breaking change adds `!` (`feat!: …`) and explains it in the body.
 - One pull request is one coherent change, with its tests and documentation.
+- The description has two sections, **Why** (the problem, described generally) and **What** (the change,
+  ending with **Breaking.** when something breaks). It is public: no personal data (names, addresses, accounts),
+  nothing about a particular installation or its incidents, no review notes.
 - Tests check real behaviour, never a copy of the implementation or of another repository.
 
 ## Checks
